@@ -20,7 +20,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the app directory.
      */
     appPath(_path) {
-        return this.basePath(`app/${_path ?? ""}`);
+        return this.basePath(`app/${_path || ""}`);
     }
     /**
      * Resolves a path at the project root.
@@ -29,7 +29,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path at the project root.
      */
     basePath(_path) {
-        return resolve(this.cwd, _path ?? "");
+        return resolve(this.cwd, _path || "");
     }
     /**
      * Resolves a path within the commands directory.
@@ -38,7 +38,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the commands directory.
      */
     commandsPath(_path) {
-        return this.basePath(`commands/${_path ?? ""}`);
+        return this.basePath(`commands/${_path || ""}`);
     }
     /**
      * Resolves a path within the config directory.
@@ -47,7 +47,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the config directory.
      */
     configPath(_path) {
-        return this.basePath(`config/${_path ?? ""}`);
+        return this.basePath(`config/${_path || ""}`);
     }
     /**
      * Resolves a path within the app/controllers directory.
@@ -56,7 +56,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the controllers directory.
      */
     controllersPath(_path) {
-        return this.basePath(`app/controllers/${_path ?? ""}`);
+        return this.basePath(`app/controllers/${_path || ""}`);
     }
     /**
      * Resolves a path within the database directory.
@@ -65,7 +65,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the database directory.
      */
     databasePath(_path) {
-        return this.basePath(`database/${_path ?? ""}`);
+        return this.basePath(`database/${_path || ""}`);
     }
     /**
      * Resolves a path within the app/jobs directory.
@@ -74,7 +74,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the jobs directory.
      */
     jobsPath(_path) {
-        return this.basePath(`app/jobs/${_path ?? ""}`);
+        return this.basePath(`app/jobs/${_path || ""}`);
     }
     /**
      * Resolves a path within the app/middlewares directory.
@@ -83,7 +83,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the middlewares directory.
      */
     middlewaresPath(_path) {
-        return this.basePath(`app/middlewares/${_path ?? ""}`);
+        return this.basePath(`app/middlewares/${_path || ""}`);
     }
     /**
      * Resolves a path within the app/models directory.
@@ -92,7 +92,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the models directory.
      */
     modelsPath(_path) {
-        return this.basePath(`app/models/${_path ?? ""}`);
+        return this.basePath(`app/models/${_path || ""}`);
     }
     /**
      * Resolves a path within the public directory.
@@ -101,7 +101,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the public directory.
      */
     publicPath(_path) {
-        return this.basePath(`public/${_path ?? ""}`);
+        return this.basePath(`public/${_path || ""}`);
     }
     /**
      * Resolves a path within the resources directory.
@@ -110,7 +110,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the resources directory.
      */
     resourcesPath(_path) {
-        return this.basePath(`resources/${_path ?? ""}`);
+        return this.basePath(`resources/${_path || ""}`);
     }
     /**
      * Resolves a path within the routes directory.
@@ -119,7 +119,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the routes directory.
      */
     routesPath(_path) {
-        return this.basePath(`routes/${_path ?? ""}`);
+        return this.basePath(`routes/${_path || ""}`);
     }
     /**
      * Resolves a path at the project root.
@@ -128,7 +128,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path at the project root.
      */
     rootPath(_path) {
-        return this.basePath(_path ?? "");
+        return this.basePath(_path || "");
     }
     /**
      * Resolves a path within the storage directory.
@@ -137,7 +137,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the storage directory.
      */
     storagePath(_path) {
-        return this.basePath(`storage/${_path ?? ""}`);
+        return this.basePath(`storage/${_path || ""}`);
     }
     /**
      * Resolves a path within the tests directory.
@@ -146,7 +146,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the tests directory.
      */
     testsPath(_path) {
-        return this.basePath(`tests/${_path ?? ""}`);
+        return this.basePath(`tests/${_path || ""}`);
     }
     /**
      * Resolves a path within the app/validators directory.
@@ -155,7 +155,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the validators directory.
      */
     validatorsPath(_path) {
-        return this.basePath(`app/validators/${_path ?? ""}`);
+        return this.basePath(`app/validators/${_path || ""}`);
     }
     /**
      * Resolves a path within the app/websockets directory.
@@ -164,6 +164,6 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the websockets directory.
      */
     websocketsPath(_path) {
-        return this.basePath(`app/websockets/${_path ?? ""}`);
+        return this.basePath(`app/websockets/${_path || ""}`);
     }
 }

@@ -24,7 +24,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the app directory.
      */
     public appPath(_path?: string): string {
-        return this.basePath(`app/${_path ?? ""}`);
+        return this.basePath(`app/${_path || ""}`);
     }
 
     /**
@@ -34,7 +34,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path at the project root.
      */
     public basePath(_path?: string): string {
-        return resolve(this.cwd, _path ?? "");
+        return resolve(this.cwd, _path || "");
     }
 
     /**
@@ -44,7 +44,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the commands directory.
      */
     public commandsPath(_path?: string): string {
-        return this.basePath(`commands/${_path ?? ""}`);
+        return this.basePath(`commands/${_path || ""}`);
     }
 
     /**
@@ -54,7 +54,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the config directory.
      */
     public configPath(_path?: string): string {
-        return this.basePath(`config/${_path ?? ""}`);
+        return this.basePath(`config/${_path || ""}`);
     }
 
     /**
@@ -64,7 +64,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the controllers directory.
      */
     public controllersPath(_path?: string): string {
-        return this.basePath(`app/controllers/${_path ?? ""}`);
+        return this.basePath(`app/controllers/${_path || ""}`);
     }
 
     /**
@@ -74,7 +74,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the database directory.
      */
     public databasePath(_path?: string): string {
-        return this.basePath(`database/${_path ?? ""}`);
+        return this.basePath(`database/${_path || ""}`);
     }
 
     /**
@@ -84,7 +84,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the jobs directory.
      */
     public jobsPath(_path?: string): string {
-        return this.basePath(`app/jobs/${_path ?? ""}`);
+        return this.basePath(`app/jobs/${_path || ""}`);
     }
 
     /**
@@ -94,7 +94,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the middlewares directory.
      */
     public middlewaresPath(_path?: string): string {
-        return this.basePath(`app/middlewares/${_path ?? ""}`);
+        return this.basePath(`app/middlewares/${_path || ""}`);
     }
 
     /**
@@ -104,7 +104,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the models directory.
      */
     public modelsPath(_path?: string): string {
-        return this.basePath(`app/models/${_path ?? ""}`);
+        return this.basePath(`app/models/${_path || ""}`);
     }
 
     /**
@@ -114,7 +114,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the public directory.
      */
     public publicPath(_path?: string): string {
-        return this.basePath(`public/${_path ?? ""}`);
+        return this.basePath(`public/${_path || ""}`);
     }
 
     /**
@@ -124,7 +124,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the resources directory.
      */
     public resourcesPath(_path?: string): string {
-        return this.basePath(`resources/${_path ?? ""}`);
+        return this.basePath(`resources/${_path || ""}`);
     }
 
     /**
@@ -134,7 +134,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the routes directory.
      */
     public routesPath(_path?: string): string {
-        return this.basePath(`routes/${_path ?? ""}`);
+        return this.basePath(`routes/${_path || ""}`);
     }
 
     /**
@@ -144,7 +144,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path at the project root.
      */
     public rootPath(_path?: string): string {
-        return this.basePath(_path ?? "");
+        return this.basePath(_path || "");
     }
 
     /**
@@ -154,7 +154,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the storage directory.
      */
     public storagePath(_path?: string): string {
-        return this.basePath(`storage/${_path ?? ""}`);
+        return this.basePath(`storage/${_path || ""}`);
     }
 
     /**
@@ -164,7 +164,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the tests directory.
      */
     public testsPath(_path?: string): string {
-        return this.basePath(`tests/${_path ?? ""}`);
+        return this.basePath(`tests/${_path || ""}`);
     }
 
     /**
@@ -174,7 +174,7 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the validators directory.
      */
     public validatorsPath(_path?: string): string {
-        return this.basePath(`app/validators/${_path ?? ""}`);
+        return this.basePath(`app/validators/${_path || ""}`);
     }
 
     /**
@@ -184,6 +184,6 @@ export default class PathBuilder {
      * @returns {string} Absolute path to the websockets directory.
      */
     public websocketsPath(_path?: string): string {
-        return this.basePath(`app/websockets/${_path ?? ""}`);
+        return this.basePath(`app/websockets/${_path || ""}`);
     }
 }
